@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alexander Andrei Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#">Alexander Andrei</a>
+
+        <div>
+            <a class="nav-link d-inline text-white" href="#about">About</a>
+            <a class="nav-link d-inline text-white" href="#education">Education</a>
+            <a class="nav-link d-inline text-white" href="#projects">Projects</a>
+            <a class="nav-link d-inline text-white" href="#experience">Experience</a>
+            <a class="nav-link d-inline text-white" href="#skills">Skills</a>
+            <a class="nav-link d-inline text-white" href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<header class="hero-section">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <h1>Alexander Andrei</h1>
+
+            <h2>Final Year Computing Student</h2>
+
+            <p>
+                I am a final year Software Development student at TU Dublin.
+                I am interested in software development cloud technology and AI.
+            </p>
+
+            <a href="#projects" class="btn btn-primary">
+                View Projects
+            </a>
+
+            <a href="#contact" class="btn btn-outline-dark">
+                Contact Me
+            </a>
+
+        </div>
+
+        <img src="images/Alex Image.jpg"
+             alt="Photo of Alexander Andrei"
+             class="hero-image">
+
+    </div>
+
+</header>
+
+<section id="about">
+
+    <div class="container">
+
+        <h2>About Me</h2>
+
+        <div class="content-box">
+
+            <p>
+                I am studying Computing with Software Development at TU Dublin.
+                During my degree I have worked on web development software cloud
+                and data projects.
+            </p>
+
+            <p>
+                I also completed work experience in the technology industry where
+                I worked with Python React SQL AI tools and cloud technology.
+            </p>
+
+            <button class="btn btn-primary"
+                    onclick="showMore()">
+                Show More
+            </button>
+
+            <p id="moreAbout"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="education" class="bg-light">
+
+    <div class="container">
+
+        <h2>Education</h2>
+
+        <div class="content-box">
+
+            <h3>BSc Computing Software Development</h3>
+
+            <p><strong>College:</strong> TU Dublin Tallaght</p>
+            <p><strong>Year:</strong> Final Year</p>
+            <p><strong>Expected Graduation:</strong> 2027</p>
+
+            <h3>Selected Modules</h3>
+
+            <ul>
+                <li>Software Development</li>
+                <li>Cloud Computing</li>
+                <li>Data Visualisation</li>
+                <li>Web Development</li>
+                <li>Database Development</li>
+                <li>Artificial Intelligence</li>
+                <li>Private Cloud Architecture</li>
+            </ul>
+
+            <h3>Module Grades</h3>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Module</th>
+                    <th>Grade</th>
+                </tr>
+
+                <tr>
+                    <td>Private Cloud Architecture CA1</td>
+                    <td>A2</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <div class="container">
+
+        <h2>Projects</h2>
+
+        <p>
+            These are some projects I have completed during my degree.
+        </p>
+
+        <button class="btn btn-primary"
+                onclick="filterProjects('all')">
+            All
+        </button>
+
+        <button class="btn btn-outline-primary"
+                onclick="filterProjects('cloud')">
+            Cloud
+        </button>
+
+        <button class="btn btn-outline-primary"
+                onclick="filterProjects('web')">
+            Web
+        </button>
+
+        <button class="btn btn-outline-primary"
+                onclick="filterProjects('data')">
+            Data
+        </button>
+
+        <div class="project" data-category="cloud">
+
+            <h3>Final Year Cloud Infrastructure Project</h3>
+
+            <p>
+                My final year project looks at ways small companies can build
+                reliable and repeatable cloud infrastructure using tools such
+                as Terraform.
+            </p>
+
+        </div>
+
+        <div class="project" data-category="web">
+
+            <h3>EV Charging Station Web App</h3>
+
+            <p>
+                This team project was a web application that showed electric
+                vehicle charging station availability and charging information.
+            </p>
+
+        </div>
+
+        <div class="project" data-category="data">
+
+            <h3>Video Game Sales Dashboard</h3>
+
+            <p>
+                I created a Tableau dashboard comparing PlayStation Nintendo
+                and Xbox video game sales.
+            </p>
+
+        </div>
+
+        <div class="project" data-category="web">
+
+            <h3>College Project</h3>
+
+            <p>
+                Project details will be added here.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="experience" class="bg-light">
+
+    <div class="container">
+
+        <h2>Work Experience</h2>
+
+        <div class="content-box">
+
+            <h3>AI Consultant Financial Services</h3>
+
+            <p><strong>Company:</strong> FinancialBrokerAI</p>
+            <p><strong>Period:</strong> March 2026 to August 2026</p>
+
+            <p>
+                During my placement I worked on AI and software solutions
+                for the financial services industry.
+            </p>
+
+            <h3>Main Responsibilities</h3>
+
+            <ul>
+                <li>Research on financial regulation and data protection</li>
+                <li>Worked with AI tools and prompt testing</li>
+                <li>Worked with Python and React</li>
+                <li>Used SQL and Google Cloud</li>
+                <li>Completed software testing</li>
+                <li>Helped with client support and demonstrations</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <div class="container">
+
+        <h2>Skills and Achievements</h2>
+
+        <div class="content-box">
+
+            <h3>Technical Skills</h3>
+
+            <ul>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>SQL</li>
+                <li>Git</li>
+                <li>AWS</li>
+                <li>Google Cloud</li>
+            </ul>
+
+            <h3>Achievements</h3>
+
+            <ul>
+                <li>Completed professional work placement</li>
+                <li>Completed several software and cloud projects</li>
+                <li>Created an interactive Tableau dashboard</li>
+                <li>Reached final year of BSc Computing</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="hobbies" class="bg-light">
+
+    <div class="container">
+
+        <h2>Hobbies and Interests</h2>
+
+        <div class="content-box">
+
+            <h3>Technology</h3>
+
+            <p>
+                I enjoy learning about new technology and working on personal projects.
+            </p>
+
+            <h3>Gaming</h3>
+
+            <p>
+                Gaming is one of my main hobbies and I enjoy playing games on different platforms.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="container">
+
+        <h2>Contact Me</h2>
+
+        <div class="content-box">
+
+            <p>
+                Click the button below to view my contact information.
+            </p>
+
+            <button class="btn btn-primary"
+                    data-bs-toggle="modal"
+                    data-bs-target="#contactModal">
+                View Contact Information
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="modal fade" id="contactModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-body">
+
+                <h2>Contact Information</h2>
+
+                <p><strong>Email:</strong> alexanderandrei1603@gmail.com</p>
+                <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/alexanderandrei1603/</p>
+                <p><strong>GitHub:</strong> https://github.com/Alex-lab668</p>
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

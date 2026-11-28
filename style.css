@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #212529;
+}
+
+.nav-link {
+    margin-left: 15px;
+}
+
+.hero-section {
+    background-color: #f8f9fa;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text {
+    width: 65%;
+}
+
+.hero-image {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 8px;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+.content-box {
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.project {
+    border: 1px solid #dddddd;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+#experience ul,
+#skills ul {
+    padding-left: 20px;
+}
+
+#experience li,
+#skills li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+
+    .hero-content {
+        display: block;
+        text-align: center;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 200px;
+        height: 200px;
+        margin-top: 25px;
+    }
+}
