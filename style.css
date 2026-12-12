@@ -97,8 +97,9 @@ h3 {
 }
 
 .back-to-top {
-    text-align: center;
-    padding: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
 }
 
 @media (max-width: 768px) {
